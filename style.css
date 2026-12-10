@@ -1,0 +1,4 @@
+/* Дополнительные пользовательские стили при необходимости */
+body {
+    -webkit-tap-highlight-color: transparent;
+}
